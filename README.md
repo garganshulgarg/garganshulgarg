@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hi, I'm Anshul Garg  
 
-<!--
-**garganshulgarg/garganshulgarg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Principal Engineer | Cloud, DevOps & Platform Engineering  
+AWS Certified | Kubernetes | Terraform | GitHub Actions | Backstage  
 
-Here are some ideas to get you started:
+[![Portfolio](https://img.shields.io/badge/Portfolio-garganshulgarg.github.io-blue?style=for-the-badge)](https://garganshulgarg.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/anshul-garg-cse)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔧 Skills
+- **Cloud & DevOps**: AWS, SRE, Kubernetes, Terraform, AWS CDK  
+- **Programming**: Java, Python, Golang, Typescript, Shell Script  
+- **Tools**: Backstage, GitHub Actions, LangChain, SAP Commerce (Hybris)  
+
+---
+
+### 📜 Certifications
+- AWS Solutions Architect – Professional  
+- AWS DevOps Engineer – Professional  
+- SAP Commerce Cloud Developer 2023  
+- Mirakl Certified Integrator  
+
+---
+
+### 📌 Portfolio
+👉 Check my complete resume and projects: [garganshulgarg.github.io](https://garganshulgarg.github.io)
